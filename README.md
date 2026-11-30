@@ -198,7 +198,7 @@ The author declares that he has no competing financial interests or personal rel
 
 ### Author
 **Matvei Dmitrievich Igumnov** (ORCID: [0009-0001-7924-1522](https://orcid.org/0009-0001-7924-1522))  
-   *Department of Information Security, Moscow Polytechnic University, Moscow, Russia*  
+   *Independent Researcher — Quantum Systems & Cryptographic Security*  
    Email: `matvei@iqumnov.com`
 
 ### Parametric Transparency & Open Science
@@ -355,13 +355,13 @@ qib schedule --platform heron --tenants 3 --algo spectral
 
 ---
 
-## 8. Автор, аффилиация и академический статус
+## 8. Автор и академический статус
 
 Автор заявляет об отсутствии конфликта интересов и личных связей, способных повлиять на результаты разработки.
 
 ### Автор
 **Матвей Дмитриевич Игумнов** (ORCID: [0009-0001-7924-1522](https://orcid.org/0009-0001-7924-1522))  
-   *Кафедра «Информационная безопасность», Московский политехнический университет, Москва, Россия*  
+   *Независимый исследователь — квантовые системы и криптографическая безопасность*  
    Email: `matvei@iqumnov.com`
 
 ---

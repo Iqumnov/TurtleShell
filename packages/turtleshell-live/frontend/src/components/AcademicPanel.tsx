@@ -232,8 +232,8 @@ export const AcademicPanel: React.FC = () => {
       {renderQuTiPAuditSection(true)}
 
       <div className="border-t border-[var(--border-color)] mt-2 pt-2 flex flex-col gap-1 text-xs text-[var(--text-muted)] font-mono">
-        <span className="font-bold text-[var(--text-main)]">Автор и аффилиация:</span>
-        <span>Игумнов Матвей Дмитриевич (Московский Политех) — ORCID: 0009-0001-7924-1522 | matvei@iqumnov.com</span>
+        <span className="font-bold text-[var(--text-main)]">Автор и исследовательский профиль:</span>
+        <span>Игумнов Матвей Дмитриевич (Независимый исследователь) — ORCID: 0009-0001-7924-1522 | matvei@iqumnov.com</span>
       </div>
     </div>
   ) : (
@@ -305,8 +305,8 @@ export const AcademicPanel: React.FC = () => {
       {renderQuTiPAuditSection(false)}
 
       <div className="border-t border-[var(--border-color)] mt-2 pt-2 flex flex-col gap-1 text-xs text-[var(--text-muted)] font-mono">
-        <span className="font-bold text-[var(--text-main)]">Author &amp; affiliation:</span>
-        <span>Matvei D. Igumnov (Moscow Polytech) — ORCID: 0009-0001-7924-1522 | matvei@iqumnov.com</span>
+        <span className="font-bold text-[var(--text-main)]">Author &amp; research profile:</span>
+        <span>Matvei D. Igumnov (Independent Researcher) — ORCID: 0009-0001-7924-1522 | matvei@iqumnov.com</span>
       </div>
     </div>
   );

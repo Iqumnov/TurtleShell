@@ -139,7 +139,7 @@ def compile_academic_report(results: List[Dict[str, Any]], format_type: str = "m
     if format_type == "markdown":
         report = f"""# {title}
 
-*M. D. Igumnov (Lead Architect & Developer) • Moscow Polytechnic University*
+*M. D. Igumnov (Lead Architect & Developer) • Independent Researcher*
 
 ---
 
@@ -204,7 +204,7 @@ The simulation software, benchmarking suite, and QPU calibration datasets suppor
 </head>
 <body>
     <h1>{_md_inline_to_html(title)}</h1>
-    <div class="authors">M. D. Igumnov (Lead Architect &amp; Developer) &bull; Moscow Polytechnic University</div>
+    <div class="authors">M. D. Igumnov (Lead Architect &amp; Developer) &bull; Independent Researcher</div>
     
     <div class="abstract">
         <strong>Abstract:</strong> {_md_inline_to_html(abstract)}

@@ -1,6 +1,6 @@
 # Empirical Analysis of Process Isolation in Commercial Multi-Tenant Quantum Processing Units
 
-*M. D. Igumnov (Lead Architect & Developer) • Moscow Polytechnic University*
+*M. D. Igumnov (Lead Architect & Developer) • Independent Researcher*
 
 ---
 

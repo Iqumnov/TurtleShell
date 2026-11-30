@@ -194,7 +194,7 @@ Contour 4 continuously samples environmental and calibration telemetry:
 
 The author declares that he has no competing financial interests or personal relationships that could have appeared to influence the work reported in this software framework.
 
-- **Author & Lead Architect**: Matvei Dmitrievich Igumnov (Department of Information Security, Moscow Polytechnic University, Moscow, Russia)
+- **Author & Lead Architect**: Matvei Dmitrievich Igumnov (Independent Researcher, Quantum Systems & Cryptographic Security)
 - **EuroHPC / European Alignment**: Architectural profiles correspond to European open-science hardware initiatives (AQT trapped-ion, PASQAL neutral atom, IQM superconducting transmon) compatible with EuroHPC JU and LuxProvide MeluXina infrastructure in Luxembourg.
 - **Parametric Transparency**: All physical parameters, gate error rates, and coherence times are derived transparently from open, peer-reviewed academic literature with verifiable DOIs.
 - **Civilian Computational Focus**: The framework is strictly designed for open-access civilian computational quantum architectures.
