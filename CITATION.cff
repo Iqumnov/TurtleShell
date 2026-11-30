@@ -9,6 +9,6 @@ authors:
 title: "TurtleShell: Multi-Contour Process Isolation and Side-Channel Defense Framework for Multi-Tenant Quantum Clouds"
 version: 1.0.0
 doi: "10.5281/zenodo.24528037"
-date-released: 2026-11-25
+date-released: 2026-12-01
 url: "https://github.com/Iqumnov/TurtleShell"
 license: MIT

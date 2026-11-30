@@ -2,7 +2,7 @@
 
 **Specification Version:** 1.0  
 **Target Architecture:** Multi-Tenant Quantum Cloud Process Isolation  
-**Author & Lead Architect:** Matvei Dmitrievich Igumnov (Moscow Poly)  
+**Author & Lead Architect:** Matvei Dmitrievich Igumnov (Independent Researcher)  
 **License:** MIT License  
 **Reference DOI:** [10.5281/zenodo.24528037](https://doi.org/10.5281/zenodo.24528037)  
 
